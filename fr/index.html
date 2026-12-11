@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="fr" href="https://corementora.com/fr/">
 <link rel="alternate" hreflang="x-default" href="https://corementora.com/">
 <link rel="icon" type="image/png" href="../favicon.png">
-<meta name="theme-color" content="#2e5bff">
+<meta name="theme-color" content="#6050dc">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Corementora">
 <meta property="og:title" content="Corementora – Applis et vidéos du Québec">
@@ -33,12 +33,12 @@
 /* VOICE: friendly, plain, a small studio talking to people
    IDEA: a studio's front door, its mark large on the brand blue
    PICTURE: the Noyau mark (open C around an orange dot) drawn big
-   COLOUR and TYPE: brand blue #2e5bff, navy night, orange dot #ffb347; Manrope + system
+   COLOUR and TYPE: Moroccan (Majorelle) blue #6050dc, navy night, red dot #b22234 (Old Glory red); Manrope + system
    LAYOUT: blue hero band, then YouTube channels, then apps, then footer */
 :root{color-scheme:light dark;
   --bg:light-dark(#f4f5f7,#0e1014);--surface:light-dark(#fff,#171a20);--ink:light-dark(#16181d,#f2f4f7);
-  --muted:light-dark(#5b6270,#9aa3af);--line:light-dark(#e2e5ea,#2a2f38);--accent:light-dark(#2e5bff,#7d9bff);
-  --hero:light-dark(#2e5bff,#141b33);--heroInk:#fff;--ring:light-dark(#fff,#7d9bff);--dot:#ffb347}
+  --muted:light-dark(#5b6270,#9aa3af);--line:light-dark(#e2e5ea,#2a2f38);--accent:light-dark(#6050dc,#a49af0);
+  --hero:light-dark(#6050dc,#1d1748);--heroInk:#fff;--ring:light-dark(#fff,#a49af0);--dot:#b22234}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
@@ -55,7 +55,7 @@ h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;text-wrap:bal
 .hero p{font-size:19px;margin:0 0 24px;max-width:34em;opacity:.92}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;font-weight:700;text-decoration:none}
-.btn.solid{background:#fff;color:#1c3fd1}
+.btn.solid{background:#fff;color:#4a3bc4}
 .btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
 .mark{width:100%;max-width:340px;justify-self:center;aspect-ratio:1}
 .mark .dot{animation:pulse 3s ease-in-out infinite;transform-origin:214px 150px}
@@ -71,6 +71,7 @@ h2{font-size:28px;line-height:1.15;margin:0 0 6px}
 .card .go{margin-top:auto;font-weight:700;text-decoration:none}
 .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 20px}.links .go{margin-top:0}
 .card .go:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--dot);outline-offset:3px}
+header .btn:focus-visible,header a:focus-visible{outline-color:#fff}
 .play{flex:none;width:40px;height:40px;border-radius:12px;background:#ff0033;display:grid;place-items:center}
 .play svg{width:16px;height:16px;fill:#fff;margin-left:2px}
 .app{flex:none;width:40px;height:40px;border-radius:12px;object-fit:cover}
