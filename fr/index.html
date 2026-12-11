@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corementora – Applis et vidéos du Québec</title>
+<meta name="description" content="Corementora est un petit studio indépendant du Québec. On crée des applis Android simples et on publie des vidéos sur YouTube.">
+<link rel="canonical" href="https://corementora.com/fr/">
+<link rel="alternate" hreflang="en" href="https://corementora.com/">
+<link rel="alternate" hreflang="fr" href="https://corementora.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://corementora.com/">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta name="theme-color" content="#2e5bff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Corementora">
+<meta property="og:title" content="Corementora – Applis et vidéos du Québec">
+<meta property="og:url" content="https://corementora.com/fr/">
+<meta property="og:image" content="https://corementora.com/img/corementora-logo.png">
+<meta property="og:description" content="Des applis Android simples et des vidéos sur YouTube, par un petit studio indépendant.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+    "name": "Corementora",
+    "url": "https://corementora.com/",
+  "logo": "https://corementora.com/img/corementora-logo.png",
+  "email": "corementora@gmail.com",
+  "sameAs": ["https://www.youtube.com/channel/UCmlwbsbMdEQ_zoXdwIs4_-Q", "https://www.youtube.com/channel/UCGMPgmuJEdV8zncdH2ZyPRA"]
+}
+</script>
+<style>
+/* VOICE: friendly, plain, a small studio talking to people
+   IDEA: a studio's front door, its mark large on the brand blue
+   PICTURE: the Noyau mark (open C around an orange dot) drawn big
+   COLOUR and TYPE: brand blue #2e5bff, navy night, orange dot #ffb347; Manrope + system
+   LAYOUT: blue hero band, then YouTube channels, then apps, then footer */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f5f7,#0e1014);--surface:light-dark(#fff,#171a20);--ink:light-dark(#16181d,#f2f4f7);
+  --muted:light-dark(#5b6270,#9aa3af);--line:light-dark(#e2e5ea,#2a2f38);--accent:light-dark(#2e5bff,#7d9bff);
+  --hero:light-dark(#2e5bff,#141b33);--heroInk:#fff;--ring:light-dark(#fff,#7d9bff);--dot:#ffb347}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--accent)}
+h1,h2,.brand{font-family:"Manrope",-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header.hero{background:var(--hero);color:var(--heroInk)}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:20px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:20px;color:#fff;text-decoration:none}
+.brand svg{width:34px;height:34px}
+.top a.lang{color:#fff;font-size:15px}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center;padding:40px 0 56px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;text-wrap:balance;letter-spacing:-.5px}
+.hero p{font-size:19px;margin:0 0 24px;max-width:34em;opacity:.92}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+.btn.solid{background:#fff;color:#1c3fd1}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+.mark{width:100%;max-width:340px;justify-self:center;aspect-ratio:1}
+.mark .dot{animation:pulse 3s ease-in-out infinite;transform-origin:214px 150px}
+@keyframes pulse{50%{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.mark .dot{animation:none}}
+section{padding:48px 0 8px}
+h2{font-size:28px;line-height:1.15;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;font-size:20px;display:flex;gap:12px;align-items:center}
+.card p{margin:0;color:var(--muted)}
+.card .go{margin-top:auto;font-weight:700;text-decoration:none}
+.links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 20px}.links .go{margin-top:0}
+.card .go:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--dot);outline-offset:3px}
+.play{flex:none;width:40px;height:40px;border-radius:12px;background:#ff0033;display:grid;place-items:center}
+.play svg{width:16px;height:16px;fill:#fff;margin-left:2px}
+.app{flex:none;width:40px;height:40px;border-radius:12px;object-fit:cover}
+.appTile{flex:none;width:40px;height:40px;border-radius:12px;background:#0f766e;color:#fff;display:grid;place-items:center;font-weight:800}
+footer{margin:56px 0 0;padding:20px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;gap:16px;flex-wrap:wrap}
+@media (max-width:600px){.heroGrid{grid-template-columns:1fr;padding:28px 0 40px}.mark{max-width:180px;grid-row:1}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="./"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#noyau"/></svg>Corementora</a>
+      <a class="lang" href="../" hreflang="en" lang="en">English</a>
+    </div>
+    <div class="heroGrid">
+      <div>
+        <h1>Des applis simples et des vidéos courtes, faites au Québec</h1>
+        <p>Corementora est un petit studio indépendant. On crée des applis Android qui te sauvent quelques gestes chaque jour, et on partage ce qu’on apprend sur YouTube.</p>
+        <div class="btns">
+          <a class="btn solid" href="#youtube">Voir sur YouTube</a>
+          <a class="btn ghost" href="#apps">Voir nos applis</a>
+        </div>
+      </div>
+      <svg class="mark" viewBox="0 0 300 300" role="img" aria-label="Logo Corementora">
+        <defs>
+          <g id="noyau">
+            <path d="M206 96 A72 72 0 1 0 206 204" fill="none" stroke="var(--ring)" stroke-width="44" stroke-linecap="butt"/>
+            <circle class="dot" cx="214" cy="150" r="27" fill="var(--dot)"/>
+          </g>
+        </defs>
+        <use href="#noyau"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="youtube">
+    <h2>Nos chaînes YouTube</h2>
+    <p class="sub">Deux chaînes, deux genres d’histoires bien différents.</p>
+    <div class="cards">
+      <article class="card">
+        <h3><span class="play"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z"/></svg></span>Same Night, Two Prayers</h3>
+        <p>« Somewhere tonight, someone is praying for the opposite. » Des vidéos qui racontent l’histoire, à commencer par la veille de Noël 1914.</p>
+        <a class="go" href="https://www.youtube.com/channel/UCmlwbsbMdEQ_zoXdwIs4_-Q">Ouvrir la chaîne →</a>
+      </article>
+      <article class="card">
+        <h3><span class="play"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z"/></svg></span>Get You In</h3>
+        <p>ServiceNow, de l’intérieur : pièges de la plateforme, bonnes pratiques, applis scopées et ServiceNow SDK, avec le code source sur GitHub.</p>
+        <a class="go" href="https://www.youtube.com/channel/UCGMPgmuJEdV8zncdH2ZyPRA">Ouvrir la chaîne →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="apps">
+    <h2>Nos applis</h2>
+    <p class="sub">Gratuites sur Google Play, en français et en anglais.</p>
+    <div class="cards">
+      <article class="card">
+        <h3><img class="app" src="../img/zeroless-icon.png" alt="" width="40" height="40">Zeroless</h3>
+        <p>La calculatrice qui comprend 5k. Tape 5k, obtiens 5 000, avec des convertisseurs de devises et d’unités qui marchent hors ligne.</p>
+        <span class="links"><a class="go" href="https://play.google.com/store/apps/details?id=com.corementora.zeroless">Disponible sur Google Play →</a><a class="go" href="https://corementora.github.io/fr/">En savoir plus →</a></span>
+      </article>
+      <article class="card">
+        <h3><span class="appTile" aria-hidden="true">P</span>PassBy</h3>
+        <p>Une liste d’achats qui te fait signe quand tu passes près d’un magasin qui vend ce qu’il te faut.</p>
+        <a class="go" href="https://corementora.github.io/passby/">En savoir plus →</a>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Corementora</span>
+    <a href="mailto:corementora@gmail.com">corementora@gmail.com</a>
+    <a href="https://corementora.github.io/privacy.html#fr">Confidentialité Zeroless</a>
+    <a href="https://corementora.github.io/passby/privacy.html">Confidentialité PassBy</a>
+    <a href="../" hreflang="en" lang="en">English version</a>
+  </footer>
+</main>
+</body>
+</html>
